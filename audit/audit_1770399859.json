@@ -1,0 +1,22 @@
+{
+    "timestamp": "2026-02-06 23:14:19.586895",
+    "question": "How should AT1 capital be reported?\n",
+    "scenario": "",
+    "retrieved_rules": [
+        "CRR Article 52: AT1 eligibility criteria",
+        "PRA Rulebook 3.2.1: Hybrid instruments treatment",
+        "COREP C01.00 field C0020 used for AT1 capital"
+    ],
+    "llm_output": {
+        "template": "C01.00",
+        "field_code": "C0020",
+        "field_name": "Additional Tier 1 Capital",
+        "value_gbp": 25000000,
+        "justification": "Hybrid instrument qualifies as AT1 under CRR Art 52.",
+        "rule_references": [
+            "CRR Art 52",
+            "PRA 3.2.1"
+        ]
+    },
+    "validation": []
+}

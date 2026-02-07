@@ -1,0 +1,10 @@
+PRA Rulebook - Own Funds (Extract)
+
+Paragraph 3.2.1:
+Additional Tier 1 (AT1) capital instruments must meet the eligibility criteria set out in CRR Article 52.
+
+CRR Article 52:
+Hybrid capital instruments may qualify as AT1 capital provided they are perpetual, subordinated, and non-cumulative.
+
+PRA Guidance 4.1:
+Banks must report AT1 capital under COREP template C01.00 field C0020.
